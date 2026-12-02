@@ -38,6 +38,11 @@ Because what’s a dev-profile without some ✨stats✨?
       <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ayopedro&hide=shell&langs_count=8&layout=compact&show_icons=true" alt="Top Languages" />
     </td>
   </tr>
+  <tr>
+    <td>
+      [![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=ayopedro&theme=0)](https://git-wrapped.com/profiles/ayopedro)
+    </td>
+  </tr>
 </table>
 
 ---
